@@ -1,0 +1,12 @@
+# --- Core Framework (Pinned for Stability) ---
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-ollama==0.2.0
+
+# --- Data Processing & Memory ---
+faiss-cpu
+pypdf
+
+# --- User Interface ---
+streamlit
+watchdog

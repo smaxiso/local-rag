@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+
+# FAISS index
+faiss_index_local/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# PDF samples
+sample.pdf
+
+# VS Code
+.vscode/
