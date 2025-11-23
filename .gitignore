@@ -10,6 +10,12 @@ venv/
 # FAISS index
 faiss_index_local/
 
+# Local persistent data
+.rag_data/
+
+# Diagrams and markdown
+*.mmd
+
 # Streamlit
 .streamlit/
 
@@ -25,6 +31,9 @@ Thumbs.db
 
 # PDF samples
 sample.pdf
+
+# Uploaded PDFs (if any)
+*.pdf
 
 # VS Code
 .vscode/
